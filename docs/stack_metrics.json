@@ -1,0 +1,47 @@
+{
+  "weights": {
+    "JupyterIntegration": 0.3,
+    "ToolingExtensibility": 0.25,
+    "ImplementationComplexity": 0.15,
+    "Reliability": 0.15,
+    "ClientCompatibility": 0.15
+  },
+  "candidates": [
+    {
+      "name": "python_fastmcp_core",
+      "JupyterIntegration": 5,
+      "ToolingExtensibility": 5,
+      "ImplementationComplexity": 4,
+      "Reliability": 4,
+      "ClientCompatibility": 5,
+      "weighted_score": 4.7
+    },
+    {
+      "name": "python_sdk_manual",
+      "JupyterIntegration": 5,
+      "ToolingExtensibility": 3,
+      "ImplementationComplexity": 2,
+      "Reliability": 3,
+      "ClientCompatibility": 3,
+      "weighted_score": 3.45
+    },
+    {
+      "name": "hybrid_ts_core_python_bridge",
+      "JupyterIntegration": 4,
+      "ToolingExtensibility": 4,
+      "ImplementationComplexity": 2,
+      "Reliability": 3,
+      "ClientCompatibility": 4,
+      "weighted_score": 3.55
+    },
+    {
+      "name": "typescript_core",
+      "JupyterIntegration": 2,
+      "ToolingExtensibility": 3,
+      "ImplementationComplexity": 3,
+      "Reliability": 2,
+      "ClientCompatibility": 4,
+      "weighted_score": 2.7
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "super-jupyter-mcp"
+version = "0.1.0"
+description = "Super Jupyter MCP server with structured context and execution orchestration"
+readme = "README.md"
+authors = [{ name = "hj92l", email = "hj92l@example.com" }]
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=0.3.0",
+    "fastmcp>=0.3.0",
+    "nbformat>=5.9",
+    "jupyter-client>=8.6",
+    "ipykernel>=6.29",
+    "networkx>=3.2",
+    "pydantic>=2.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.6",
+    "mypy>=1.10",
+]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra --strict-markers"
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I", "B", "UP", "N", "ANN"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = false
+ignore_missing_imports = true
+check_untyped_defs = true

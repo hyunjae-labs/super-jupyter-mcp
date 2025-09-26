@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "super-jupyter-mcp": {
+      "command": "python",
+      "args": [
+        "-m",
+        "super_jupyter_mcp.server"
+      ]
+    }
+  }
+}
