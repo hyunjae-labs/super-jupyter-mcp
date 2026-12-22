@@ -7,7 +7,7 @@ name = "super-jupyter-mcp"
 version = "0.1.0"
 description = "Super Jupyter MCP server with structured context and execution orchestration"
 readme = "README.md"
-authors = [{ name = "hj92l", email = "hj92l@example.com" }]
+authors = [{ name = "hyunjae-labs", email = "144637128+hyunjae-labs@users.noreply.github.com" }]
 license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [
